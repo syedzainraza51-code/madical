@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .navbar {
+    background: #2f3e46;
+    padding: 30px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+.menu-btn {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 24px;
+    font-size: 14px;
+    cursor: pointer;
+      transition:0.5s ease;;
+}
+.menu-btn:hover{
+background-color: white;
+color: black;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    color: white;
+     font-size: 30px;
+    font-weight: bold;
+}
+.logo .highlight {
+    color: #1abc9c;
+}
+.book-btn {
+    background: #1abc9c;
+    border: none;
+    color: white;
+    padding: 16px 40px;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+     transition: 0.5s ease;
+}
+.book-btn:hover {
+    background: #16a085;
+     transform: translateY(-4px);
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 20%;
+     background: #223136; 
+    color: #fff;
+    border-radius: 0% 0% 10% 10%;
+margin-top: 6.5%;
+}
+.hero-content h1 {
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.hero-content h1 span {
+    color: #13cc88;
+}
+.hero-content p {
+    margin: 20px 0 30px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary {
+    background: #12d38c;
+    padding: 14px 28px;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.5s ease;
+}
+
+.btn-outline {
+    border: 2px solid #fff;
+    padding: 14px 28px;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: bold;
+}
+.btn-primary,
+.btn-outline {
+    text-decoration: none;
+}
+.btn-primary:hover {
+    background: #16a085;
+     transform: translateY(-5px)
+    }
+.btn-outline:hover {
+    color: #13cc88;      
+    border-color:#13cc88;
+}
+
+
+.highlight-box {
+  width: 80%;
+  margin: auto;
+  margin-top: -40px;
+  background: #1f3a42;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: #06d6a0;
+}
+.btn-special {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 40px;
+  background: #06d6a0;
+  color: white;
+  border-radius: 40px;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.btn-special:hover {
+  transform: translateY(-5px);
+}
+
+
+
+
+
+
+
+
+.specialties {
+  text-align: center;
+  padding: 60px 0;
+}
+
+
+.section-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #2b2b2b;
+}
+
+
+.underline {
+  height: 4px;
+  width: 80px;
+  background: #06d6a0;
+  border-radius: 5px;
+  margin: 10px auto 40px;
+}
+
+
+.specialties-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.specialty-card {
+  background: #f6f6f6;
+  padding: 30px;
+  width: 260px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.specialty-card:hover {
+  transform: translateY(-8px);
+}
+
+
+.fa-solid{
+  font-size: 45px;
+  color: #06d6a0;
+  margin-bottom: 15px;
+}
+
+
+
+.specialty-card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+.specialty-card p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+
+    
+    .section-title {
+        text-align: center;
+        font-size: 35px;
+        font-weight: bold;
+        color: #00a37a;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    
+    .doctors-container {
+        width: 90%;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+        gap: 35px;
+        flex-wrap: wrap;
+    }
+
+    
+    .doctor-card {
+        background: #ffffff;
+        width: 300px;
+        padding: 20px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+    }
+
+    .doctor-card img {
+        width: 100%;
+        height: 290px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .doctor-card h1 {
+        margin-top: 20px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .doctor-card p {
+        margin-top: 5px;
+        font-size: 25px;
+        color: #00a37a;
+    }
+
+  
+    .doctor-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    
+    .btn-container {
+        text-align: center;
+        margin-top: 40px;
+        margin-bottom: 60px;
+    }
+
+    .btn-container button {
+        background: #00a37a;
+        color: white;
+        padding: 15px 35px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-container button:hover {
+        background: #008f67;
+        transform: scale(1.05);
+    }
+
+
+    </style>
+</head>
+<body>
+    <header class="navbar">
+    <button class="menu-btn"> MENU</button>
+
+    <div class="logo">
+        <span class="text">MediCare<span class="highlight">Central</span></span>
+    </div>
+
+    <button class="book-btn">BOOK APPOINTMENT</button>
+</header>
+<div class="hero">
+
+    <div class="hero-img">
+
+    </div>
+    <div class="hero-content">
+        <h1>
+            best caring <br>
+            <span>
+                better healthcare
+            </span>
+        </h1>
+         <p>
+            Experience world-class medical facilities and compassionate care 24/7. 
+            Our renowned surgeons use cutting-edge technology for minimal recovery time.
+        </p>
+        <div class="hero-button">
+            <a href="#" class="btn-primary">BOOK AN APPOINTMENT</a>
+            <a href="#"class="btn-outline">CONTACT US</a>
+        </div>
+          
+</div>
+<div class="hero-pic">
+        <img src="https://medical-care-site.netlify.app/assets/hero-image.png" alt="">
+    </div>
+</div>
+ <div class="highlight-box">
+  <h2>"Your Health is Our Lifeline."</h2>
+  <p>Meet our expert doctors dedicated to personalized and effective treatment.</p>
+
+  <a href="#" class="btn-special">TALK TO A SPECIALIST</a>
+ </div>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<section class="specialties">
+  <h2 class="section-title">Our Special Doctor Specialties</h2>
+  <div class="underline"></div>
+
+  <div class="specialties-container">
+
+    <div class="specialty-card">
+      <i class="fa-solid fa-brain icon"></i>
+
+      <h3>Neurology</h3>
+      <p>Expert care for brain and nervous system disorders.</p>
+    </div>
+
+    <div class="specialty-card">
+      <i class="fa-solid fa-bone"></i>
+<i class="fa-solid fa-bone"></i>
+
+      <h3>Orthopedics</h3>
+      <p>Joint, bone, and muscle repair and rehabilitation.</p>
+    </div>
+
+    <div class="specialty-card">
+      <i class="fa-solid fa-heart"></i>
+
+      <h3>Cardiology</h3>
+      <p>Leading heart specialists and diagnostic services.</p>
+    </div>
+
+    <div class="specialty-card">
+      <i class="fa-solid fa-child"></i>
+
+      <h3>Pediatrics</h3>
+      <p>Compassionate care for children and adolescents.</p>
+    </div>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+    <h2 class="section-title">Meet Our Top Rated Doctors</h2>
+
+    <div class="doctors-container">
+
+        <div class="doctor-card">
+            <img src="https://medical-care-site.netlify.app/assets/hero-image.png" alt="Doctor">
+            <h1>Dr. Alan Walker</h1>
+            <p>Chief Cardiologist</p>
+        </div>
+
+        <div class="doctor-card">
+            <img src="https://medical-care-site.netlify.app/assets/doctor-1.jpg" alt="Doctor">
+            <h1>Dr. Tom Chen</h1>
+            <p>Pediatric Specialist</p>
+        </div>
+
+        <div class="doctor-card">
+            <img src="https://medical-care-site.netlify.app/assets/doctor-2.png" alt="Doctor">
+            <h1>Dr. Ben Carter</h1>
+            <p>Head Surgeon</p>
+        </div>
+
+    </div>
+
+    <div class="btn-container">
+        <button>BOOK AN APPOINTMENT TODAY</button>
+    </div>
+  </div>
+</section>
+
+    
+
+
+
+
+
+</body>
+</html>
